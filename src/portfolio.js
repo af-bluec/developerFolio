@@ -20,10 +20,10 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "Alex Cipher",
+  title: "Hi all, I'm Alex",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
+    "A passionate Cybersecurity Engineer 🔒 specializing in Penetration Testing, Network Security, and Threat Intelligence. Experienced in securing enterprise systems, conducting vulnerability assessments, and implementing robust security solutions to protect against evolving cyber threats."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
@@ -33,13 +33,12 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
+  github: "https://github.com/alexcipher",
+  linkedin: "https://www.linkedin.com/in/alexcipher/",
+  gmail: "alex.cipher@securemail.com",
+  gitlab: "https://gitlab.com/alexcipher",
+  twitter: "https://twitter.com/alexcipher",
+  medium: "https://medium.com/@alexcipher",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -49,14 +48,17 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
+  subTitle: "CYBERSECURITY SPECIALIST PROTECTING SYSTEMS AND HUNTING THREATS",
   skills: [
     emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
+      "⚡ Conduct comprehensive penetration testing and vulnerability assessments on web applications, networks, and infrastructure"
     ),
-    emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
+    emoji("⚡ Implement security monitoring solutions using SIEM platforms and threat intelligence feeds"),
     emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
+      "⚡ Perform incident response, digital forensics, and malware analysis to identify and mitigate security breaches"
+    ),
+    emoji(
+      "⚡ Design and deploy secure network architectures with firewalls, IDS/IPS, and zero-trust principles"
     )
   ],
 
@@ -65,39 +67,39 @@ https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
+      skillName: "linux",
+      fontAwesomeClassname: "fab fa-linux"
     },
     {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
+      skillName: "python",
+      fontAwesomeClassname: "fab fa-python"
     },
     {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
+      skillName: "security",
+      fontAwesomeClassname: "fas fa-shield-alt"
     },
     {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
+      skillName: "network",
+      fontAwesomeClassname: "fas fa-network-wired"
     },
     {
-      skillName: "reactjs",
-      fontAwesomeClassname: "fab fa-react"
+      skillName: "terminal",
+      fontAwesomeClassname: "fas fa-terminal"
     },
     {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
+      skillName: "lock",
+      fontAwesomeClassname: "fas fa-lock"
     },
     {
-      skillName: "swift",
-      fontAwesomeClassname: "fab fa-swift"
+      skillName: "bug",
+      fontAwesomeClassname: "fas fa-bug"
     },
     {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
+      skillName: "server",
+      fontAwesomeClassname: "fas fa-server"
     },
     {
-      skillName: "sql-database",
+      skillName: "database",
       fontAwesomeClassname: "fas fa-database"
     },
     {
@@ -105,16 +107,20 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-aws"
     },
     {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
-    {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
-    },
-    {
       skillName: "docker",
       fontAwesomeClassname: "fab fa-docker"
+    },
+    {
+      skillName: "git",
+      fontAwesomeClassname: "fab fa-git-alt"
+    },
+    {
+      skillName: "fingerprint",
+      fontAwesomeClassname: "fas fa-fingerprint"
+    },
+    {
+      skillName: "user-secret",
+      fontAwesomeClassname: "fas fa-user-secret"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -126,23 +132,28 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Harvard University",
+      schoolName: "MIT",
       logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
+      subHeader: "Master of Science in Cybersecurity",
+      duration: "September 2018 - May 2020",
+      desc: "Specialized in Advanced Network Security, Cryptography, and Cyber Threat Intelligence. Conducted research on zero-day vulnerability detection using machine learning.",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Published research on AI-driven threat detection systems",
+        "Led cybersecurity competition team to national finals",
+        "GPA: 3.9/4.0"
       ]
     },
     {
-      schoolName: "Stanford University",
+      schoolName: "Carnegie Mellon University",
       logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
+      subHeader: "Bachelor of Science in Information Security",
+      duration: "September 2014 - May 2018",
+      desc: "Graduated with honors. Focused on Network Security, Ethical Hacking, Digital Forensics, and Secure Software Development.",
+      descBullets: [
+        "Dean's List all semesters",
+        "Captain of CTF (Capture The Flag) competition team",
+        "Completed advanced courses in Malware Analysis and Reverse Engineering"
+      ]
     }
   ]
 };
@@ -153,16 +164,24 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Frontend/Design", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
+      Stack: "Penetration Testing", //Insert stack or technology you have experience in
+      progressPercentage: "95%" //Insert relative proficiency in percentage
     },
     {
-      Stack: "Backend",
-      progressPercentage: "70%"
+      Stack: "Network Security",
+      progressPercentage: "90%"
     },
     {
-      Stack: "Programming",
-      progressPercentage: "60%"
+      Stack: "Threat Intelligence",
+      progressPercentage: "85%"
+    },
+    {
+      Stack: "Incident Response",
+      progressPercentage: "88%"
+    },
+    {
+      Stack: "Security Automation",
+      progressPercentage: "80%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -174,29 +193,31 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
-      company: "Facebook",
+      role: "Senior Security Engineer",
+      company: "CyberDefense Corp",
       companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      date: "January 2021 – Present",
+      desc: "Leading security operations and penetration testing initiatives for Fortune 500 clients. Architecting enterprise security solutions and managing incident response team.",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Conducted 50+ penetration tests identifying critical vulnerabilities and reducing security risks by 85%",
+        "Implemented SIEM solution (Splunk) monitoring 10M+ events daily, reducing incident response time by 60%",
+        "Led red team exercises simulating advanced persistent threats (APT) to test organizational defenses",
+        "Mentored junior security analysts and developed security training programs"
       ]
     },
     {
-      role: "Front-End Developer",
-      company: "Quora",
+      role: "Penetration Tester",
+      company: "SecureNet Solutions",
       companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      date: "June 2019 – December 2020",
+      desc: "Performed comprehensive security assessments including web application testing, network penetration testing, and social engineering campaigns for diverse clients across finance, healthcare, and technology sectors."
     },
     {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
+      role: "Security Analyst Intern",
+      company: "TechGuard Inc",
       companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      date: "May 2018 – August 2018",
+      desc: "Assisted in vulnerability assessments, security monitoring, and incident response activities. Developed Python scripts for automating security tasks and threat detection."
     }
   ]
 };
@@ -212,29 +233,29 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  title: "Major Security Projects",
+  subtitle: "ENTERPRISE SECURITY IMPLEMENTATIONS AND CRITICAL INFRASTRUCTURE PROTECTION",
   projects: [
     {
       image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      projectName: "Healthcare Security Overhaul",
+      projectDesc: "Led comprehensive security assessment and remediation for a major healthcare provider, securing patient data for 2M+ users and achieving HIPAA compliance. Implemented zero-trust architecture and advanced threat detection.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
+          name: "Case Study",
+          url: "#"
         }
         //  you can add extra buttons here.
       ]
     },
     {
       image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      projectName: "Financial Services Penetration Testing",
+      projectDesc: "Conducted extensive penetration testing for a fintech company, identifying 47 vulnerabilities including 8 critical issues. Provided detailed remediation guidance resulting in PCI-DSS compliance certification.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://nextu.se/"
+          name: "View Report",
+          url: "#"
         }
       ]
     }
@@ -246,57 +267,58 @@ const bigProjects = {
 // Include certificates, talks etc
 
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
+  title: emoji("Certifications & Achievements 🏆 "),
   subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
+    "Professional Security Certifications, Bug Bounties, and Recognition in the Cybersecurity Community",
 
   achievementsCards: [
     {
-      title: "Google Code-In Finalist",
+      title: "OSCP - Offensive Security Certified Professional",
       subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
+        "Earned the prestigious OSCP certification after completing the rigorous 24-hour practical penetration testing exam. Demonstrated advanced exploitation techniques and privilege escalation skills.",
       image: require("./assets/images/codeInLogo.webp"),
-      imageAlt: "Google Code-In Logo",
+      imageAlt: "OSCP Logo",
       footerLink: [
         {
-          name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
+          name: "Verify Certification",
+          url: "#"
         },
         {
-          name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        },
-        {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
+          name: "Exam Experience",
+          url: "#"
         }
       ]
     },
     {
-      title: "Google Assistant Action",
+      title: "CISSP - Certified Information Systems Security Professional",
       subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
+        "Achieved CISSP certification demonstrating expertise across 8 security domains including Security Operations, Asset Security, and Security Architecture.",
       image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "Google Assistant Action Logo",
+      imageAlt: "CISSP Logo",
       footerLink: [
         {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
+          name: "View Certification",
+          url: "#"
         }
       ]
     },
-
     {
-      title: "PWA Web App Developer",
-      subtitle: "Completed Certifcation from SMIT for PWA Web App Development",
+      title: "CEH - Certified Ethical Hacker",
+      subtitle: "Certified Ethical Hacker with expertise in penetration testing methodologies, vulnerability assessment, and security auditing techniques.",
       image: require("./assets/images/pwaLogo.webp"),
-      imageAlt: "PWA Logo",
+      imageAlt: "CEH Logo",
       footerLink: [
-        {name: "Certification", url: ""},
-        {
-          name: "Final Project",
-          url: "https://pakistan-olx-1.firebaseapp.com/"
-        }
+        {name: "Certification", url: "#"}
+      ]
+    },
+    {
+      title: "Bug Bounty Hunter - Hall of Fame",
+      subtitle: "Recognized by Google, Microsoft, and Facebook for discovering critical security vulnerabilities. Earned $50K+ in bug bounty rewards.",
+      image: require("./assets/images/pwaLogo.webp"),
+      imageAlt: "Bug Bounty Logo",
+      footerLink: [
+        {name: "HackerOne Profile", url: "#"},
+        {name: "Bugcrowd Profile", url: "#"}
       ]
     }
   ],
@@ -306,22 +328,28 @@ const achievementSection = {
 // Blogs Section
 
 const blogSection = {
-  title: "Blogs",
+  title: "Security Blog & Research",
   subtitle:
-    "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
+    "Sharing knowledge about cybersecurity, vulnerability research, and defensive strategies to help secure the digital world.",
   displayMediumBlogs: "true", // Set true to display fetched medium blogs instead of hardcoded ones
   blogs: [
     {
-      url: "https://blog.usejournal.com/create-a-google-assistant-action-and-win-a-google-t-shirt-and-cloud-credits-4a8d86d76eae",
-      title: "Win a Google Assistant Tshirt and $200 in Google Cloud Credits",
+      url: "#",
+      title: "Advanced Techniques for Bypassing Web Application Firewalls",
       description:
-        "Do you want to win $200 and Google Assistant Tshirt by creating a Google Assistant Action in less then 30 min?"
+        "Deep dive into WAF evasion techniques including encoding methods, protocol manipulation, and timing attacks. Learn how attackers bypass security controls and how to defend against these techniques."
     },
     {
-      url: "https://medium.com/@saadpasta/why-react-is-the-best-5a97563f423e",
-      title: "Why REACT is The Best?",
+      url: "#",
+      title: "Building a Threat Intelligence Platform with Open Source Tools",
       description:
-        "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
+        "Complete guide to setting up your own threat intelligence platform using MISP, TheHive, and Cortex. Automate threat hunting and incident response workflows."
+    },
+    {
+      url: "#",
+      title: "Zero-Day Vulnerability Discovery: My Journey to Finding Critical Bugs",
+      description:
+        "Personal experience and methodology for discovering zero-day vulnerabilities in enterprise software. Includes fuzzing techniques, code review strategies, and responsible disclosure practices."
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -330,17 +358,29 @@ const blogSection = {
 // Talks Sections
 
 const talkSection = {
-  title: "TALKS",
+  title: "CONFERENCE TALKS & WORKSHOPS",
   subtitle: emoji(
-    "I LOVE TO SHARE MY LIMITED KNOWLEDGE AND GET A SPEAKER BADGE 😅"
+    "SHARING CYBERSECURITY KNOWLEDGE AT INDUSTRY CONFERENCES AND SECURITY MEETUPS 🎤"
   ),
 
   talks: [
     {
-      title: "Build Actions For Google Assistant",
-      subtitle: "Codelab at GDG DevFest Karachi 2019",
-      slides_url: "https://bit.ly/saadpasta-slides",
-      event_url: "https://www.facebook.com/events/2339906106275053/"
+      title: "Advanced Penetration Testing Techniques",
+      subtitle: "Black Hat USA 2023 - Arsenal Session",
+      slides_url: "#",
+      event_url: "#"
+    },
+    {
+      title: "Building a Security Operations Center from Scratch",
+      subtitle: "DEF CON 31 - Blue Team Village",
+      slides_url: "#",
+      event_url: "#"
+    },
+    {
+      title: "Web Application Security: Beyond OWASP Top 10",
+      subtitle: "BSides San Francisco 2023",
+      slides_url: "#",
+      event_url: "#"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -349,8 +389,8 @@ const talkSection = {
 // Podcast Section
 
 const podcastSection = {
-  title: emoji("Podcast 🎙️"),
-  subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
+  title: emoji("Security Podcast 🎙️"),
+  subtitle: "DISCUSSING CYBERSECURITY TRENDS, THREAT LANDSCAPE, AND DEFENSE STRATEGIES",
 
   // Please Provide with Your Podcast embeded Link
   podcast: [
@@ -371,19 +411,19 @@ const resumeSection = {
 const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
-    "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+    "Need a security assessment or want to discuss cybersecurity? Let's connect and secure your infrastructure.",
+  number: "+1-555-SECURE-1",
+  email_address: "alex.cipher@securemail.com"
 };
 
 // Twitter Section
 
 const twitterDetails = {
-  userName: "twitter", //Replace "twitter" with your twitter username without @
+  userName: "alexcipher", //Replace "twitter" with your twitter username without @
   display: true // Set true to display this section, defaults to false
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
 
 export {
   illustration,
