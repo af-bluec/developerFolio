@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Menu Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .test-container {
+            border: 2px solid #333;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .menu-btn {
+            display: none;
+        }
+        .menu-btn:checked ~ .menu {
+            display: block;
+            background: #f0f0f0;
+            padding: 10px;
+        }
+        .menu {
+            display: none;
+        }
+        .toggle-switch {
+            background: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            margin: 10px 0;
+        }
+        .hamburger {
+            cursor: pointer;
+            padding: 10px;
+            background: #333;
+            color: white;
+            display: inline-block;
+        }
+        .status {
+            margin: 10px 0;
+            padding: 10px;
+            background: #e3f2fd;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mobile Menu Auto-Close Test</h1>
+    
+    <div class="test-container">
+        <h2>Test Scenario</h2>
+        <p>This simulates the mobile menu behavior:</p>
+        
+        <label class="hamburger" for="menu-btn">☰ Menu</label>
+        <input class="menu-btn" type="checkbox" id="menu-btn" />
+        
+        <div class="menu">
+            <p>Menu Items:</p>
+            <ul>
+                <li>Skills</li>
+                <li>Experience</li>
+                <li>Contact</li>
+            </ul>
+            <button class="toggle-switch" onclick="toggleTheme()">🌙 Toggle Theme</button>
+        </div>
+        
+        <div class="status" id="status">
+            Menu Status: <span id="menu-status">Closed</span><br>
+            Theme: <span id="theme-status">Light</span>
+        </div>
+    </div>
+
+    <div class="test-container">
+        <h2>Test Instructions</h2>
+        <ol>
+            <li>Click the "☰ Menu" button to open the menu</li>
+            <li>Click the "🌙 Toggle Theme" button</li>
+            <li>Observe: The menu should automatically close</li>
+        </ol>
+    </div>
+
+    <script>
+        let isDark = false;
+        const menuBtn = document.getElementById('menu-btn');
+        const menuStatus = document.getElementById('menu-status');
+        const themeStatus = document.getElementById('theme-status');
+
+        // Monitor menu state
+        menuBtn.addEventListener('change', function() {
+            menuStatus.textContent = this.checked ? 'Open' : 'Closed';
+            menuStatus.style.color = this.checked ? 'green' : 'red';
+        });
+
+        // Simulate the closeMenu function from Header.js
+        function closeMenu() {
+            const menuBtn = document.getElementById("menu-btn");
+            if (menuBtn) {
+                menuBtn.checked = false;
+            }
+        }
+
+        // Simulate theme toggle with auto-close
+        function toggleTheme() {
+            isDark = !isDark;
+            themeStatus.textContent = isDark ? 'Dark' : 'Light';
+            
+            // This is the key functionality - close menu after toggle
+            closeMenu();
+            
+            alert('Theme toggled! Menu should now be closed.');
+        }
+    </script>
+</body>
+</html>
