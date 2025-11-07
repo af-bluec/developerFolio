@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Menu Auto-Close Test - Issue #735</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        .test-info {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-info h2 {
+            margin-top: 0;
+            color: #2196F3;
+        }
+        .success-box {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .success-box strong {
+            color: #155724;
+        }
+        .instructions {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .instructions ol {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .instructions li {
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+        .code-block {
+            background: #f4f4f4;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            overflow-x: auto;
+        }
+        .iframe-container {
+            margin: 20px 0;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        iframe {
+            width: 100%;
+            height: 700px;
+            border: none;
+            display: block;
+        }
+        .resize-buttons {
+            margin: 20px 0;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .resize-btn {
+            padding: 12px 24px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .resize-btn:hover {
+            background: #1976D2;
+        }
+        .resize-btn.mobile {
+            background: #FF9800;
+        }
+        .resize-btn.mobile:hover {
+            background: #F57C00;
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #28a745;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐛 GitHub Issue #735 - Mobile Menu Auto-Close Test</h1>
+        
+        <div class="test-info">
+            <h2>📋 Issue Description</h2>
+            <p>For screen sizes ≤770px, improve user experience by making the navbar close automatically when the user toggles the theme switch button (light/dark mode).</p>
+        </div>
+
+        <div class="test-info">
+            <h2>✅ Implementation Changes</h2>
+            <ul class="feature-list">
+                <li><strong>ToggleSwitch Component:</strong> Added optional <code>onToggle</code> callback prop</li>
+                <li><strong>Header Component:</strong> Created <code>closeMenu()</code> function that unchecks the menu checkbox</li>
+                <li><strong>Integration:</strong> Passed <code>closeMenu</code> to ToggleSwitch as <code>onToggle</code> prop</li>
+            </ul>
+        </div>
+
+        <div class="success-box">
+            <strong>✨ Expected Behavior:</strong> When you toggle the theme switch on mobile view (≤768px), the navigation menu should automatically close, providing a better user experience.
+        </div>
+
+        <div class="instructions">
+            <h3>🧪 Testing Instructions:</h3>
+            <ol>
+                <li><strong>Resize to Mobile View:</strong> Click the "Mobile View (375px)" button below or manually resize your browser window to ≤770px width</li>
+                <li><strong>Open Menu:</strong> Click the hamburger menu icon (☰) in the top-right corner</li>
+                <li><strong>Toggle Theme:</strong> Click the theme toggle switch (☀️ for light mode or 🌜 for dark mode)</li>
+                <li><strong>Verify:</strong> The menu should automatically close after toggling the theme</li>
+                <li><strong>Desktop Test:</strong> Click "Desktop View" button and verify the toggle still works normally</li>
+            </ol>
+        </div>
+
+        <div class="resize-buttons">
+            <button class="resize-btn mobile" onclick="resizeIframe(375)">📱 Mobile View (375px)</button>
+            <button class="resize-btn mobile" onclick="resizeIframe(768)">📱 Tablet View (768px)</button>
+            <button class="resize-btn" onclick="resizeIframe(1024)">💻 Desktop View (1024px)</button>
+            <button class="resize-btn" onclick="resizeIframe('100%')">🖥️ Full Width</button>
+        </div>
+
+        <div class="test-info">
+            <h2>📱 Live Preview</h2>
+            <p>The application is loaded below. Use the buttons above to test different screen sizes.</p>
+        </div>
+
+        <div class="iframe-container" id="iframeContainer">
+            <iframe id="testFrame" src="http://localhost:3000"></iframe>
+        </div>
+
+        <div class="test-info">
+            <h2>🔍 Code Changes</h2>
+            <h3>ToggleSwitch.js</h3>
+            <div class="code-block">
+const ToggleSwitch = ({onToggle}) => {
+  // ... existing code ...
+  
+  onChange={() => {
+    styleContext.changeTheme();
+    setChecked(!isChecked);
+    if (onToggle) {
+      onToggle();  // ← Call the callback
+    }
+  }}
+}</div>
+
+            <h3>Header.js</h3>
+            <div class="code-block">
+function Header() {
+  // ... existing code ...
+  
+  const closeMenu = () => {
+    const menuBtn = document.getElementById("menu-btn");
+    if (menuBtn) {
+      menuBtn.checked = false;  // ← Uncheck to close menu
+    }
+  };
+
+  return (
+    // ... menu items ...
+    &lt;ToggleSwitch onToggle={closeMenu} /&gt;
+  );
+}</div>
+        </div>
+    </div>
+
+    <script>
+        function resizeIframe(width) {
+            const container = document.getElementById('iframeContainer');
+            const iframe = document.getElementById('testFrame');
+            
+            if (width === '100%') {
+                container.style.maxWidth = '100%';
+                container.style.margin = '20px 0';
+            } else {
+                container.style.maxWidth = width + 'px';
+                container.style.margin = '20px auto';
+            }
+            
+            // Add visual feedback
+            container.style.transition = 'all 0.3s ease';
+            container.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+                container.style.transform = 'scale(1)';
+            }, 150);
+        }
+
+        // Set initial mobile view
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                resizeIframe(375);
+            }, 500);
+        });
+    </script>
+</body>
+</html>
